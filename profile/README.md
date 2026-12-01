@@ -1,6 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/emo-game-studio/.github/main/cs-plugins-banner.svg?v=2" alt="EMO Game Studio · Counter-Strike Plugins" width="100%">
+  <img src="https://raw.githubusercontent.com/emo-game-studio/.github/main/cs-plugins-banner.svg?v=3" alt="EMO Game Studio · Game Server Plugins" width="100%">
 </p>
+
+
+
+
 
 
 
@@ -10,17 +14,37 @@
 
 
 
-**Counter-Strike 伺服器插件與管理工具。**
 
 
 
 
-這裡整理給 Counter-Strike 伺服器管理員使用的插件與工具。重點是安裝步驟清楚、設定可調，也讓管理員在更新前就知道支援哪些版本。
+**遊戲伺服器插件與管理工具。**
+
+
+
+
+
+
+
+
+這裡開發給遊戲伺服器管理員使用的插件與工具。重點是安裝步驟清楚、設定可調，也讓管理員在更新前就知道支援哪些版本。
+
+## 目前開發
+
+- **Counter-Strike**：目前優先開發的遊戲伺服器插件。後續有其他遊戲的專案時，會在這裡獨立列出。
+
+
+
+
 
 
 
 
 ## 專案方向
+
+
+
+
 
 
 
@@ -32,7 +56,13 @@
 | **部署文件** | 安裝方式、設定範例、相容性與版本更新紀錄。 |
 
 
+
+
 ## 從這裡開始
+
+
+
+
 
 
 
