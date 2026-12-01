@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/emo-game-studio/.github/main/cs-plugins-banner.svg?v=3" alt="EMO Game Studio · Game Server Plugins" width="100%">
+  <img src="https://raw.githubusercontent.com/emo-game-studio/.github/main/cs-plugins-banner.svg?v=4" alt="EMO Game Studio · Game Server Plugins" width="100%">
 </p>
 
 
